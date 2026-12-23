@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.2.0</version>
+        <version>4.2.1</version>
         <relativePath/>
     </parent>
 
@@ -31,20 +31,20 @@
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <mustang.version>2.26.0</mustang.version>
-        <flying-saucer.version>10.8.0</flying-saucer.version>
+        <mustang.version>2.27.0</mustang.version>
+        <flying-saucer.version>10.9.0</flying-saucer.version>
         <kosit-validator.version>1.6.3</kosit-validator.version>
         <!-- renovate: datasource=github-releases depName=itplr-kosit/validator-configuration-xrechnung -->
         <xrechnung-config.version>v2026-08-31</xrechnung-config.version>
         <xrechnung-config.file>xrechnung-3.0.2-validator-configuration-2026-08-31.zip</xrechnung-config.file>
         <xrechnung-config.sha256>2530cd107c414511c5d0462ec10f886910395abfca820db82e83d70bf01221a8</xrechnung-config.sha256>
         <testcontainers.version>2.0.5</testcontainers.version>
-        <greenmail.version>2.1.15</greenmail.version>
+        <greenmail.version>2.1.18</greenmail.version>
         <bouncycastle.version>1.87</bouncycastle.version>
-        <mcp.version>2.2.0</mcp.version>
+        <mcp.version>2.2.1</mcp.version>
 
         <jacoco.version>0.8.16</jacoco.version>
-        <pitest.version>1.30.2</pitest.version>
+        <pitest.version>1.31.0</pitest.version>
         <pitest-junit5.version>1.2.3</pitest-junit5.version>
         <frontend-plugin.version>2.0.2</frontend-plugin.version>
         <download-plugin.version>2.2.0</download-plugin.version>
