@@ -1,5 +1,5 @@
 # The image of the Invoice Manager. CI builds the jar first: mvn verify.
-FROM eclipse-temurin:25-jre-noble@sha256:f3dd0838e69b881cc382237d5901e74ae3705b1056ad964b2e0e523b174fef99
+FROM eclipse-temurin:25-jre-noble@sha256:e1f573688f5faf6da5726c0edc3a52bfd8b160f512532ba3aa5a37a79d5c9ffb
 
 RUN groupadd --system --gid 10001 im \
     && useradd --system --uid 10001 --gid im --home-dir /opt/im --shell /usr/sbin/nologin im
