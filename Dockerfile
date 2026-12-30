@@ -1,6 +1,12 @@
 # The image of the Invoice Manager. CI builds the jar first: mvn verify.
 FROM eclipse-temurin:25-jre-noble@sha256:e1f573688f5faf6da5726c0edc3a52bfd8b160f512532ba3aa5a37a79d5c9ffb
 
+# Security updates of Ubuntu which the base image does not have yet, for example CVE-2026-150246 in
+# login and passwd.
+RUN apt-get update \
+    && apt-get upgrade --yes \
+    && rm -rf /var/lib/apt/lists/*
+
 RUN groupadd --system --gid 10001 im \
     && useradd --system --uid 10001 --gid im --home-dir /opt/im --shell /usr/sbin/nologin im
 
